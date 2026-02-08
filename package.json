@@ -1,0 +1,41 @@
+{
+  "name": "hoprikoffnext",
+  "version": "1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "animatext": "^1.0.1",
+    "clsx": "^2.1.1",
+    "crypto-js": "^4.2.0",
+    "dayjs": "^1.11.10",
+    "devicons-react": "^1.3.0",
+    "framer-motion": "^12.33.0",
+    "lucide-react": "^0.563.0",
+    "mysql2": "^3.9.4",
+    "next": "14.1.1",
+    "node-fetch": "^3.3.2",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-social-icons": "^6.14.0",
+    "serverless-mysql": "^1.5.5",
+    "sharp": "^0.33.3",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.1.1",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5"
+  }
+}
